@@ -1,0 +1,17 @@
+{
+ "export_id": "exp-f97865b594777a91",
+ "files": {
+  "backtest.json": {
+   "bytes": 528083,
+   "sha256": "a7fddbbfdaf8de7730e4a2a8383d8aaacbb2cfaf9700e5a354a3de8116c4a237"
+  },
+  "live.json": {
+   "bytes": 67879,
+   "sha256": "84542a6037cbd08faa60bdcc86aad754d638e2d96dbed8c0cc66b2cc1fec27a1"
+  }
+ },
+ "generated_at": "2026-12-12T04:06:45.158859Z",
+ "live_last_session": "2026-10-30",
+ "schema_version": 2,
+ "source_commit": "d9c530bff92d7810fddffa2427d0e50a08e44fd6"
+}
